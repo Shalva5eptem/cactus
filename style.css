@@ -10,7 +10,6 @@
 body {
   background-color: #ffffff;
   color: #1e2d23;
-  font-family: "Noto Sans Georgian", "Sylfaen", Arial, sans-serif;
   line-height: 1.5;
   margin: 0;
 }
@@ -50,12 +49,15 @@ body {
   width: 70%;
 }
 .hero .hero-text h1 {
-  font-size: 26px;
+  font-size: 30px;
   margin: 0 0 8px;
+  font-weight: 1100;
 }
 .hero .hero-text p {
   font-size: 12px;
   margin: 0 0 15px;
+  font-weight: 700;
+  color: #6b746d;
 }
 .hero .hero-icon {
   font-size: 90px;
@@ -67,7 +69,6 @@ body {
   border: none;
   border-radius: 25px;
   color: #ffffff;
-  font-family: "Noto Sans Georgian", "Sylfaen", Arial, sans-serif;
   font-weight: bold;
   text-align: center;
   text-decoration: none;
@@ -87,7 +88,6 @@ body {
   border: none;
   border-radius: 25px;
   color: #ffffff;
-  font-family: "Noto Sans Georgian", "Sylfaen", Arial, sans-serif;
   font-weight: bold;
   text-align: center;
   text-decoration: none;

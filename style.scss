@@ -11,7 +11,6 @@
     border: none;
     border-radius: 25px;
     color: $white;
-    font-family: $font-family;
     font-weight: bold;
     text-align: center;
     text-decoration: none;
@@ -41,7 +40,6 @@
 body {
     background-color: $white;
     color: $text;
-    font-family: $font-family;
     line-height: 1.5;
     margin: 0;
 }
@@ -82,13 +80,16 @@ body {
         width: 70%;
 
         h1 {
-            font-size: 26px;
+            font-size: 30px;
             margin: 0 0 8px;
+            font-weight: 1100;
         }
 
         p {
             font-size: 12px;
             margin: 0 0 15px;
+            font-weight: 700;
+            color: $gray;
         }
     }
 
